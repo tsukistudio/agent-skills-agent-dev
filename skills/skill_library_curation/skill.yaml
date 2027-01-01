@@ -1,0 +1,8 @@
+name: "skill_library_curation"
+title: "Skill Library Curation and Publishing"
+description: "Install, merge, and publish agent skills without redundancy, skipping what already exists, folding similar skills into the existing one, and verifying published repos are actually filled, for use when the user shares skill repos or links or asks to consolidate or share the skill library."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
